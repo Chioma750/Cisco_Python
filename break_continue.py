@@ -11,4 +11,3 @@ while True:
     if word == n:
         print("You have successfully left the loop.")
         break
-        
