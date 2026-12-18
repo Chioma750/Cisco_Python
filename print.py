@@ -1,5 +1,4 @@
 # ONE
-
 name = input("Enter your name: ")
 print("Hello, " + name + ". Nice to meet you!")
  
@@ -8,7 +7,6 @@ input()
 print("THE END.")
 
 # SECOND
-
 # x = int(input())   # input any number
 # y = int(input())  # input any number
 
@@ -17,6 +15,5 @@ print("THE END.")
 # print(x + y)   # This will cause a runtime error.
 
 # THIRD
-
 #z = y = x = 1
 #print(x, y, z, sep='*')
