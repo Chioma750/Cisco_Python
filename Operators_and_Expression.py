@@ -4,7 +4,6 @@ layer_1 = 1 / x
 layer_2 = 1 / (x + layer_1)
 layer_3 = 1 / (x + layer_2)
 y = 1 / (x + layer_3)
-
 print("y =", y)
 
 # Test Data
